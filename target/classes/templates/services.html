@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1> This is my services page</h1>
+<hr>
+
+<div class="host-tag" th:replace="~{base :: parent(~{::.third})}">
+
+<section id="main_content"> 
+<h1> This is the dynamic content</h1>
+
+</section>
+<section id="sec_content"> 
+<h1> This is the dynamic of the second content</h1>
+
+</section>
+<section class="third"> 
+<h1> This is the dynamic third content</h1>
+
+</section>
+</div>
+</body>
+</html>

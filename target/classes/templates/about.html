@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1>this is about page </h1>
+<hr>
+
+<!-- using fragment -->
+<div class="host-tag" th:replace="~{base :: parent(~{::section})}">
+
+<section>
+  <h2>This is the Dynamic content</h2>
+
+  <p>this is the wellcome page</p>
+  <button>click on Dynamic conent</button>
+</section>
+</div>
+
+</body>
+</html>

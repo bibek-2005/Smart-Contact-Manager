@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Contact Manager</title>
+  <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+  
+  <link rel="stylesheet" th:href="@{/css/output.css}">
+</head>
+<body>
+  
+  <div class=" bg-gray-200 w-1/2 p-4 flex flex-col justify-center items-center space-y-3 mx-auto mt-4">
+    <h2 class="text-2xl font-bold" th:text="${webname}">Welcome to My Project</h2>
+
+    <p class="text-xl text-gray-700">My University: <span th:text="${university}">Default University</span></p>
+    <p>GitHub Repo: <span th:text="${githubrepo}">Default Repo</span></p>
+    
+    <a th:href="${githubrepo}">Click here to visit git repo</a>
+    
+    <p class="text-gray-600">
+      Smart Contact Manager is a web-based application designed to help you 
+      organize, store, and manage your contacts efficiently. With a clean 
+      dashboard and intuitive interface, you can add, edit, and search 
+      contacts with ease. The system ensures secure storage and provides 
+      quick access to your important information, making communication 
+      smarter and more streamlined.
+    </p>
+     <div> <button class="px-3 py-3 rounded bg-blue-700 text-white hover bg-blue-600">click here</button></div>
+   
+ </div>
+
+ 
+ <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+ 
+ 
+
+</body>
+</html>
